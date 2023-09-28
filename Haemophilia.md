@@ -5,17 +5,17 @@ Haemophilia is caused by a mutation in the x chromosome. Haemophilia is most oft
 
 ##### A
 >Mutations in the F8 Gene
->12 cases per 100,000
->Missing factor VIII
+>, 12 cases per 100,000
+>, Missing factor VIII
 ##### B
 >Mutations in the F9 Gene
->3.7 cases per 100,000'
->Missing factor IX
+>, 3.7 cases per 100,000'
+>, Missing factor IX
 ##### C
 >Mutations in the F11 Gene
->The lesser known of the 3
->also known as Rosenthal Syndrome
->Missing factor XI
+>, The lesser known of the 3
+>, also known as Rosenthal Syndrome
+>, Missing factor XI
 ### Treatments availible:
 #### [[Clotting Factor or Coagulation Factor]] replacement therapy
 - [[Clotting Factors or Coagulation Factors|Clotting Factor or Coagulation Factor]] are the substance that [[Clotting Factor or Coagulation Factor#Coagulation|clots]] blood. This treatment aims to add more to the bloodstream
