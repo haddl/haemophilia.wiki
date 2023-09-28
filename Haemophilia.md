@@ -18,7 +18,7 @@ Haemophilia is caused by a mutation in the x chromosome. Haemophilia is most oft
 >, Missing factor XI
 ### Treatments availible:
 #### [[Clotting Factor or Coagulation Factor]] replacement therapy
-- [[Clotting Factors or Coagulation Factors|Clotting Factor or Coagulation Factor]] are the substance that [[Clotting Factor or Coagulation Factor|clots]] blood. This treatment aims to add more to the bloodstream
+- [[Clotting Factors or Coagulation Factors|Clotting Factor or Coagulation Factor]] are the substance that [[clots|Clotting Factor or Coagulation Factor#Coagulation]] blood. This treatment aims to add more to the bloodstream
 - [[Clotting Factors or Coagulation Factors|Clotting Factor or Coagulation Factor]] are delivered through IV
 
 #### On demand treatment
